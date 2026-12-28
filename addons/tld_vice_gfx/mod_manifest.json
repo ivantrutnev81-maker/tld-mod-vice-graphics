@@ -1,0 +1,13 @@
+{
+  "id": "tld_vice_gfx",
+  "name": "TLD Vice / GTA 6 Ultra Graphics",
+  "version": "1.1.0",
+  "engine": "4.8",
+  "autoload": "TldViceGfx",
+  "entry": "user://tld_vice_gfx/boot.gd",
+  "config": "user://tld_vice_gfx/config.json",
+  "hotkeys": {
+    "menu": "F8",
+    "split_compare": "F6"
+  }
+}
